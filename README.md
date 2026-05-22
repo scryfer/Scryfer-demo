@@ -2,7 +2,6 @@
 
 Engineering intelligent systems, scalable infrastructure, and practical technology education for the next generation.
 
----
 
 ## About
 
@@ -10,7 +9,6 @@ Scryfer is a technology company focused on building modern digital systems, AI-p
 
 Our mission is to engineer systems that improve communication, collaboration, learning, and digital productivity while advancing practical technology education and engineering knowledge.
 
----
 
 # Divisions
 
@@ -35,7 +33,6 @@ Focused on designing, building, and scaling production-grade technology systems.
 * Infrastructure Platforms
 * Internal Engineering Tools
 
----
 
 ## Scryfer Academy
 
@@ -58,7 +55,6 @@ Focused on practical technology education and engineering training.
 * Practical Labs
 * Engineering Learning Resources
 
----
 
 # Philosophy
 
@@ -72,7 +68,6 @@ We believe modern technology should:
 
 Scryfer is being built around long-term systems thinking, structured engineering practices, and continuous refinement.
 
----
 
 # Technology Focus
 
@@ -84,7 +79,6 @@ Scryfer is being built around long-term systems thinking, structured engineering
 * Developer Education
 * Scalable Web Platforms
 
----
 
 # Engineering Principles
 
@@ -95,13 +89,11 @@ Scryfer is being built around long-term systems thinking, structured engineering
 * Clear documentation
 * Continuous refinement
 
----
 
 # Status
 
 Scryfer is currently in active development and infrastructure refinement.
 
----
 
 # Contact
 
