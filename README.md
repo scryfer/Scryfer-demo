@@ -1,7 +1,3 @@
-# SCRYFER
-
-Engineering intelligent systems, scalable infrastructure, and practical technology education for the next generation.
-
 
 ## About
 
