@@ -1,11 +1,22 @@
-name: Proof HTML
+name: HTML Validation
+
 on:
   push:
+  pull_request:
   workflow_dispatch:
+
 jobs:
-  build:
+  validate-html:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: anishathalye/proof-html@v1.1.0
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate HTML
+        uses: anishathalye/proof-html@v2
         with:
           directory: ./
+          check_html: true
+          enforce_https: true
+          allow_hash_href: true
