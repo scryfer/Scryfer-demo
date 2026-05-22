@@ -1,19 +1,35 @@
 name: Auto Assign
+
 on:
   issues:
     types: [opened]
+
   pull_request:
     types: [opened]
+
 jobs:
-  run:
+  auto-assign-issue:
+    if: github.event_name == 'issues'
     runs-on: ubuntu-latest
+
     permissions:
       issues: write
-      pull-requests: write
+
     steps:
-    - name: 'Auto-assign issue'
-      uses: pozil/auto-assign-issue@v1
-      with:
+      - name: Auto-assign issue
+        uses: pozil/auto-assign-issue@v1
+        with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           assignees: target34758
           numOfAssignee: 1
+
+  auto-assign-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+
+    permissions:
+      pull-requests: write
+
+    steps:
+      - name: Auto-assign PR
+        uses: kentaro-m/auto-assign-action@v2.0.0
